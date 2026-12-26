@@ -1,0 +1,32 @@
+{
+  "name": "New Year 2027 Day",
+  "family": "Aequalyn",
+  "author": "Aequalyn",
+  "variant": "light",
+  "about": "The Aequalyn mark, or its name, over a city by the water at sunrise, with fireworks that write 2027.",
+  "colors": [
+    "#f2c663",
+    "#e07bd2",
+    "#6f9dff"
+  ],
+  "palette": {
+    "bgBase": "#f6f5fb",
+    "bgSurface": "#edebf6",
+    "bgHover": "#e2dff0",
+    "bgSelected": "#d5d0ec",
+    "bgBorder": "#cfcbe2",
+    "textPrimary": "#1f1d2e",
+    "textSecondary": "#4d4a63",
+    "textMuted": "#7f7c94",
+    "accentPrimary": "#845800",
+    "accentCyan": "#3557b7",
+    "accentGreen": "#42701f",
+    "accentOrange": "#9a4d0c",
+    "accentRed": "#b8294a",
+    "borderColors": [
+      "#c98a12",
+      "#b0449b",
+      "#3f66cf"
+    ]
+  }
+}
