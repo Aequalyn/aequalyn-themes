@@ -1,0 +1,32 @@
+{
+  "name": "Christmas",
+  "family": "Aequalyn",
+  "author": "Aequalyn",
+  "variant": "dark",
+  "about": "The Aequalyn mark, or its name, over a snowy forest in the moonlight, with a lit tree and falling snow.",
+  "colors": [
+    "#d8434e",
+    "#2f9e69",
+    "#e8b955"
+  ],
+  "palette": {
+    "bgBase": "#0c1613",
+    "bgSurface": "#12201b",
+    "bgHover": "#1a2c25",
+    "bgSelected": "#254335",
+    "bgBorder": "#294036",
+    "textPrimary": "#f1f5f0",
+    "textSecondary": "#bccbc2",
+    "textMuted": "#84968c",
+    "accentPrimary": "#f4777a",
+    "accentCyan": "#6fd3a0",
+    "accentGreen": "#8fce7a",
+    "accentOrange": "#ecc06a",
+    "accentRed": "#f4777a",
+    "borderColors": [
+      "#d8434e",
+      "#2f9e69",
+      "#e8b955"
+    ]
+  }
+}
