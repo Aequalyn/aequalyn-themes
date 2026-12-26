@@ -30,6 +30,17 @@ four loops in all.
 | --- | --- |
 | ![](themes/aequalyn/preview.jpg) **Aequalyn** · 3 colours | ![](themes/aequalyn-day/preview.jpg) **Aequalyn Day** |
 
+## The season
+
+**Christmas** and **New Year 2027**, night and day: a snowy forest with a lit tree and falling
+snow, and a city by the water under fireworks. Like Aequalyn's own, each has the mark (night,
+day) and the name (dusk, dawn) as 4K stills, and a live loop of both. Every system has them
+from the start.
+
+| | | | |
+| --- | --- | --- | --- |
+| ![](themes/christmas/preview.jpg) **Christmas** | ![](themes/christmas-day/preview.jpg) **Christmas Day** | ![](themes/new-year-2027/preview.jpg) **New Year 2027** | ![](themes/new-year-2027-day/preview.jpg) **New Year 2027 Day** |
+
 ## Gradients
 
 Thirty-six more in Aequalyn's manner, each a dark theme and a light one ("Day"): the mark and

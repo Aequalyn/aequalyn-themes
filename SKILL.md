@@ -25,6 +25,9 @@ Themes for Aequalyn. Each theme is a palette plus backgrounds that belong to it.
   the gradient); four files each, named as Aequalyn's (`1-night-`, `2-dusk-`, `3-live-night-`,
   `4-live-dusk-`; Day: day and dawn). `gradient_palette()`: the gradient's colours are the
   accents and `borderColors`; green and red stay green and red.
+- **The season (2)**, each dark and "Day" = 4 themes: Christmas and New Year 2027, family
+  "Aequalyn", four files each named as Aequalyn's. In `builtin.list`, so on every system from
+  the start.
 - **Handcrafted single-variant themes (5):** Basalt, Ember, Lumen (dark); Meadow (light);
   Tidal (dark). Two 4K stills each, no live loops, family "Aequalyn".
 - **Pack (1):** Nocturne — 3 stills, no palette; colours come from the showing background.
